@@ -1,0 +1,39 @@
+/* ================= NAV ================= */
+.header {
+  width: 100%;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.logo span {
+  color: #7b4dff;
+}
+
+/* hide desktop items on mobile */
+.nav-links,
+.contact-btn {
+  display: none;
+}
+
+/* hamburger */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 22px;
+  height: 2px;
+  background: #111;
+}
